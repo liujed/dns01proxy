@@ -90,7 +90,7 @@ require (
 	github.com/caddy-dns/westcn v1.0.0
 	github.com/caddyserver/caddy/v2 v2.11.9
 	github.com/google/go-github/v72 v72.0.0
-	github.com/liujed/caddy-dns01proxy v0.1.23
+	github.com/liujed/caddy-dns01proxy v0.2.0
 	github.com/liujed/goutil v0.0.0
 	github.com/spf13/cobra v1.10.2
 )
