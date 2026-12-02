@@ -13,5 +13,5 @@ build:
 	go build -ldflags '-w -s -X "main.version=${TAG_NAME}" -X "main.commit=${COMMIT}"' \
 		-trimpath \
 		-tags=nobadger,nomysql,nopgx \
-		-o "../../../dist/dns01proxy-azure$(EXE)" \
+		-o "../../../dist/dns01proxy-noderings$(EXE)" \
 		.

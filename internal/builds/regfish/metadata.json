@@ -1,6 +1,6 @@
 {
   "project_url": "https://github.com/caddy-dns/regfish",
   "go_mod_path": "github.com/caddy-dns/regfish",
-  "go_mod_version": "v0.0.0-20260304102646-e8c40e7e99ad",
+  "go_mod_version": "v0.0.0-20261130081909-d13374e643f2",
   "caddy_doc_url": "https://caddyserver.com/docs/modules/dns.providers.regfish"
 }

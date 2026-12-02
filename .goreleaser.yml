@@ -9,446 +9,6 @@ before:
     - go mod vendor
 
 builds:
-- id: "acmedns"
-  env:
-  - CGO_ENABLED=0
-  - GO111MODULE=on
-  main: ./internal/builds/acmedns
-  binary: dns01proxy
-  goos:
-  - darwin
-  - linux
-  - windows
-  - freebsd
-  goarch:
-  - amd64
-#  - arm
-  - arm64
-#  - s390x
-#  - ppc64le
-#  - riscv64
-#  goarm:
-#  - "5"
-#  - "6"
-#  - "7"
-  ignore:
-    - goos: darwin
-      goarch: arm
-    - goos: darwin
-      goarch: ppc64le
-    - goos: darwin
-      goarch: s390x
-    - goos: darwin
-      goarch: riscv64
-    - goos: windows
-      goarch: ppc64le
-    - goos: windows
-      goarch: s390x
-    - goos: windows
-      goarch: riscv64
-    - goos: windows
-      goarch: arm
-    - goos: freebsd
-      goarch: ppc64le
-    - goos: freebsd
-      goarch: s390x
-    - goos: freebsd
-      goarch: riscv64
-    - goos: freebsd
-      goarch: arm
-      goarm: "5"
-  flags:
-  - -trimpath
-  - -mod=readonly
-  tags:
-  - nobadger
-  - nomysql
-  - nopgx
-- id: "acmeproxy"
-  env:
-  - CGO_ENABLED=0
-  - GO111MODULE=on
-  main: ./internal/builds/acmeproxy
-  binary: dns01proxy
-  goos:
-  - darwin
-  - linux
-  - windows
-  - freebsd
-  goarch:
-  - amd64
-#  - arm
-  - arm64
-#  - s390x
-#  - ppc64le
-#  - riscv64
-#  goarm:
-#  - "5"
-#  - "6"
-#  - "7"
-  ignore:
-    - goos: darwin
-      goarch: arm
-    - goos: darwin
-      goarch: ppc64le
-    - goos: darwin
-      goarch: s390x
-    - goos: darwin
-      goarch: riscv64
-    - goos: windows
-      goarch: ppc64le
-    - goos: windows
-      goarch: s390x
-    - goos: windows
-      goarch: riscv64
-    - goos: windows
-      goarch: arm
-    - goos: freebsd
-      goarch: ppc64le
-    - goos: freebsd
-      goarch: s390x
-    - goos: freebsd
-      goarch: riscv64
-    - goos: freebsd
-      goarch: arm
-      goarm: "5"
-  flags:
-  - -trimpath
-  - -mod=readonly
-  tags:
-  - nobadger
-  - nomysql
-  - nopgx
-- id: "alidns"
-  env:
-  - CGO_ENABLED=0
-  - GO111MODULE=on
-  main: ./internal/builds/alidns
-  binary: dns01proxy
-  goos:
-  - darwin
-  - linux
-  - windows
-  - freebsd
-  goarch:
-  - amd64
-#  - arm
-  - arm64
-#  - s390x
-#  - ppc64le
-#  - riscv64
-#  goarm:
-#  - "5"
-#  - "6"
-#  - "7"
-  ignore:
-    - goos: darwin
-      goarch: arm
-    - goos: darwin
-      goarch: ppc64le
-    - goos: darwin
-      goarch: s390x
-    - goos: darwin
-      goarch: riscv64
-    - goos: windows
-      goarch: ppc64le
-    - goos: windows
-      goarch: s390x
-    - goos: windows
-      goarch: riscv64
-    - goos: windows
-      goarch: arm
-    - goos: freebsd
-      goarch: ppc64le
-    - goos: freebsd
-      goarch: s390x
-    - goos: freebsd
-      goarch: riscv64
-    - goos: freebsd
-      goarch: arm
-      goarm: "5"
-  flags:
-  - -trimpath
-  - -mod=readonly
-  tags:
-  - nobadger
-  - nomysql
-  - nopgx
-- id: "all-inkl"
-  env:
-  - CGO_ENABLED=0
-  - GO111MODULE=on
-  main: ./internal/builds/all-inkl
-  binary: dns01proxy
-  goos:
-  - darwin
-  - linux
-  - windows
-  - freebsd
-  goarch:
-  - amd64
-#  - arm
-  - arm64
-#  - s390x
-#  - ppc64le
-#  - riscv64
-#  goarm:
-#  - "5"
-#  - "6"
-#  - "7"
-  ignore:
-    - goos: darwin
-      goarch: arm
-    - goos: darwin
-      goarch: ppc64le
-    - goos: darwin
-      goarch: s390x
-    - goos: darwin
-      goarch: riscv64
-    - goos: windows
-      goarch: ppc64le
-    - goos: windows
-      goarch: s390x
-    - goos: windows
-      goarch: riscv64
-    - goos: windows
-      goarch: arm
-    - goos: freebsd
-      goarch: ppc64le
-    - goos: freebsd
-      goarch: s390x
-    - goos: freebsd
-      goarch: riscv64
-    - goos: freebsd
-      goarch: arm
-      goarm: "5"
-  flags:
-  - -trimpath
-  - -mod=readonly
-  tags:
-  - nobadger
-  - nomysql
-  - nopgx
-- id: "arvancloud"
-  env:
-  - CGO_ENABLED=0
-  - GO111MODULE=on
-  main: ./internal/builds/arvancloud
-  binary: dns01proxy
-  goos:
-  - darwin
-  - linux
-  - windows
-  - freebsd
-  goarch:
-  - amd64
-#  - arm
-  - arm64
-#  - s390x
-#  - ppc64le
-#  - riscv64
-#  goarm:
-#  - "5"
-#  - "6"
-#  - "7"
-  ignore:
-    - goos: darwin
-      goarch: arm
-    - goos: darwin
-      goarch: ppc64le
-    - goos: darwin
-      goarch: s390x
-    - goos: darwin
-      goarch: riscv64
-    - goos: windows
-      goarch: ppc64le
-    - goos: windows
-      goarch: s390x
-    - goos: windows
-      goarch: riscv64
-    - goos: windows
-      goarch: arm
-    - goos: freebsd
-      goarch: ppc64le
-    - goos: freebsd
-      goarch: s390x
-    - goos: freebsd
-      goarch: riscv64
-    - goos: freebsd
-      goarch: arm
-      goarm: "5"
-  flags:
-  - -trimpath
-  - -mod=readonly
-  tags:
-  - nobadger
-  - nomysql
-  - nopgx
-- id: "azure"
-  env:
-  - CGO_ENABLED=0
-  - GO111MODULE=on
-  main: ./internal/builds/azure
-  binary: dns01proxy
-  goos:
-  - darwin
-  - linux
-  - windows
-  - freebsd
-  goarch:
-  - amd64
-#  - arm
-  - arm64
-#  - s390x
-#  - ppc64le
-#  - riscv64
-#  goarm:
-#  - "5"
-#  - "6"
-#  - "7"
-  ignore:
-    - goos: darwin
-      goarch: arm
-    - goos: darwin
-      goarch: ppc64le
-    - goos: darwin
-      goarch: s390x
-    - goos: darwin
-      goarch: riscv64
-    - goos: windows
-      goarch: ppc64le
-    - goos: windows
-      goarch: s390x
-    - goos: windows
-      goarch: riscv64
-    - goos: windows
-      goarch: arm
-    - goos: freebsd
-      goarch: ppc64le
-    - goos: freebsd
-      goarch: s390x
-    - goos: freebsd
-      goarch: riscv64
-    - goos: freebsd
-      goarch: arm
-      goarm: "5"
-  flags:
-  - -trimpath
-  - -mod=readonly
-  tags:
-  - nobadger
-  - nomysql
-  - nopgx
-- id: "binarylane"
-  env:
-  - CGO_ENABLED=0
-  - GO111MODULE=on
-  main: ./internal/builds/binarylane
-  binary: dns01proxy
-  goos:
-  - darwin
-  - linux
-  - windows
-  - freebsd
-  goarch:
-  - amd64
-#  - arm
-  - arm64
-#  - s390x
-#  - ppc64le
-#  - riscv64
-#  goarm:
-#  - "5"
-#  - "6"
-#  - "7"
-  ignore:
-    - goos: darwin
-      goarch: arm
-    - goos: darwin
-      goarch: ppc64le
-    - goos: darwin
-      goarch: s390x
-    - goos: darwin
-      goarch: riscv64
-    - goos: windows
-      goarch: ppc64le
-    - goos: windows
-      goarch: s390x
-    - goos: windows
-      goarch: riscv64
-    - goos: windows
-      goarch: arm
-    - goos: freebsd
-      goarch: ppc64le
-    - goos: freebsd
-      goarch: s390x
-    - goos: freebsd
-      goarch: riscv64
-    - goos: freebsd
-      goarch: arm
-      goarm: "5"
-  flags:
-  - -trimpath
-  - -mod=readonly
-  tags:
-  - nobadger
-  - nomysql
-  - nopgx
-- id: "bluecat"
-  env:
-  - CGO_ENABLED=0
-  - GO111MODULE=on
-  main: ./internal/builds/bluecat
-  binary: dns01proxy
-  goos:
-  - darwin
-  - linux
-  - windows
-  - freebsd
-  goarch:
-  - amd64
-#  - arm
-  - arm64
-#  - s390x
-#  - ppc64le
-#  - riscv64
-#  goarm:
-#  - "5"
-#  - "6"
-#  - "7"
-  ignore:
-    - goos: darwin
-      goarch: arm
-    - goos: darwin
-      goarch: ppc64le
-    - goos: darwin
-      goarch: s390x
-    - goos: darwin
-      goarch: riscv64
-    - goos: windows
-      goarch: ppc64le
-    - goos: windows
-      goarch: s390x
-    - goos: windows
-      goarch: riscv64
-    - goos: windows
-      goarch: arm
-    - goos: freebsd
-      goarch: ppc64le
-    - goos: freebsd
-      goarch: s390x
-    - goos: freebsd
-      goarch: riscv64
-    - goos: freebsd
-      goarch: arm
-      goarm: "5"
-  flags:
-  - -trimpath
-  - -mod=readonly
-  tags:
-  - nobadger
-  - nomysql
-  - nopgx
 - id: "bunny"
   env:
   - CGO_ENABLED=0
@@ -2704,6 +2264,61 @@ builds:
   - nobadger
   - nomysql
   - nopgx
+- id: "muumuu"
+  env:
+  - CGO_ENABLED=0
+  - GO111MODULE=on
+  main: ./internal/builds/muumuu
+  binary: dns01proxy
+  goos:
+  - darwin
+  - linux
+  - windows
+  - freebsd
+  goarch:
+  - amd64
+#  - arm
+  - arm64
+#  - s390x
+#  - ppc64le
+#  - riscv64
+#  goarm:
+#  - "5"
+#  - "6"
+#  - "7"
+  ignore:
+    - goos: darwin
+      goarch: arm
+    - goos: darwin
+      goarch: ppc64le
+    - goos: darwin
+      goarch: s390x
+    - goos: darwin
+      goarch: riscv64
+    - goos: windows
+      goarch: ppc64le
+    - goos: windows
+      goarch: s390x
+    - goos: windows
+      goarch: riscv64
+    - goos: windows
+      goarch: arm
+    - goos: freebsd
+      goarch: ppc64le
+    - goos: freebsd
+      goarch: s390x
+    - goos: freebsd
+      goarch: riscv64
+    - goos: freebsd
+      goarch: arm
+      goarm: "5"
+  flags:
+  - -trimpath
+  - -mod=readonly
+  tags:
+  - nobadger
+  - nomysql
+  - nopgx
 - id: "mythicbeasts"
   env:
   - CGO_ENABLED=0
@@ -2764,6 +2379,61 @@ builds:
   - CGO_ENABLED=0
   - GO111MODULE=on
   main: ./internal/builds/namecheap
+  binary: dns01proxy
+  goos:
+  - darwin
+  - linux
+  - windows
+  - freebsd
+  goarch:
+  - amd64
+#  - arm
+  - arm64
+#  - s390x
+#  - ppc64le
+#  - riscv64
+#  goarm:
+#  - "5"
+#  - "6"
+#  - "7"
+  ignore:
+    - goos: darwin
+      goarch: arm
+    - goos: darwin
+      goarch: ppc64le
+    - goos: darwin
+      goarch: s390x
+    - goos: darwin
+      goarch: riscv64
+    - goos: windows
+      goarch: ppc64le
+    - goos: windows
+      goarch: s390x
+    - goos: windows
+      goarch: riscv64
+    - goos: windows
+      goarch: arm
+    - goos: freebsd
+      goarch: ppc64le
+    - goos: freebsd
+      goarch: s390x
+    - goos: freebsd
+      goarch: riscv64
+    - goos: freebsd
+      goarch: arm
+      goarm: "5"
+  flags:
+  - -trimpath
+  - -mod=readonly
+  tags:
+  - nobadger
+  - nomysql
+  - nopgx
+- id: "nameocean"
+  env:
+  - CGO_ENABLED=0
+  - GO111MODULE=on
+  main: ./internal/builds/nameocean
   binary: dns01proxy
   goos:
   - darwin
@@ -3204,6 +2874,61 @@ builds:
   - CGO_ENABLED=0
   - GO111MODULE=on
   main: ./internal/builds/njalla
+  binary: dns01proxy
+  goos:
+  - darwin
+  - linux
+  - windows
+  - freebsd
+  goarch:
+  - amd64
+#  - arm
+  - arm64
+#  - s390x
+#  - ppc64le
+#  - riscv64
+#  goarm:
+#  - "5"
+#  - "6"
+#  - "7"
+  ignore:
+    - goos: darwin
+      goarch: arm
+    - goos: darwin
+      goarch: ppc64le
+    - goos: darwin
+      goarch: s390x
+    - goos: darwin
+      goarch: riscv64
+    - goos: windows
+      goarch: ppc64le
+    - goos: windows
+      goarch: s390x
+    - goos: windows
+      goarch: riscv64
+    - goos: windows
+      goarch: arm
+    - goos: freebsd
+      goarch: ppc64le
+    - goos: freebsd
+      goarch: s390x
+    - goos: freebsd
+      goarch: riscv64
+    - goos: freebsd
+      goarch: arm
+      goarm: "5"
+  flags:
+  - -trimpath
+  - -mod=readonly
+  tags:
+  - nobadger
+  - nomysql
+  - nopgx
+- id: "noderings"
+  env:
+  - CGO_ENABLED=0
+  - GO111MODULE=on
+  main: ./internal/builds/noderings
   binary: dns01proxy
   goos:
   - darwin
@@ -4686,126 +4411,6 @@ builds:
   - nopgx
 
 archives:
-  - id: acmedns
-    ids:
-    - acmedns
-    format_overrides:
-      - goos: windows
-        formats: zip
-    wrap_in_directory: true
-    name_template: >-
-      {{ .ProjectName }}_
-      {{- .Version }}_acmedns_
-      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
-      {{- .Arch }}
-      {{- with .Arm }}v{{ . }}{{ end }}
-      {{- with .Mips }}_{{ . }}{{ end }}
-      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
-  - id: acmeproxy
-    ids:
-    - acmeproxy
-    format_overrides:
-      - goos: windows
-        formats: zip
-    wrap_in_directory: true
-    name_template: >-
-      {{ .ProjectName }}_
-      {{- .Version }}_acmeproxy_
-      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
-      {{- .Arch }}
-      {{- with .Arm }}v{{ . }}{{ end }}
-      {{- with .Mips }}_{{ . }}{{ end }}
-      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
-  - id: alidns
-    ids:
-    - alidns
-    format_overrides:
-      - goos: windows
-        formats: zip
-    wrap_in_directory: true
-    name_template: >-
-      {{ .ProjectName }}_
-      {{- .Version }}_alidns_
-      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
-      {{- .Arch }}
-      {{- with .Arm }}v{{ . }}{{ end }}
-      {{- with .Mips }}_{{ . }}{{ end }}
-      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
-  - id: all-inkl
-    ids:
-    - all-inkl
-    format_overrides:
-      - goos: windows
-        formats: zip
-    wrap_in_directory: true
-    name_template: >-
-      {{ .ProjectName }}_
-      {{- .Version }}_all-inkl_
-      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
-      {{- .Arch }}
-      {{- with .Arm }}v{{ . }}{{ end }}
-      {{- with .Mips }}_{{ . }}{{ end }}
-      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
-  - id: arvancloud
-    ids:
-    - arvancloud
-    format_overrides:
-      - goos: windows
-        formats: zip
-    wrap_in_directory: true
-    name_template: >-
-      {{ .ProjectName }}_
-      {{- .Version }}_arvancloud_
-      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
-      {{- .Arch }}
-      {{- with .Arm }}v{{ . }}{{ end }}
-      {{- with .Mips }}_{{ . }}{{ end }}
-      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
-  - id: azure
-    ids:
-    - azure
-    format_overrides:
-      - goos: windows
-        formats: zip
-    wrap_in_directory: true
-    name_template: >-
-      {{ .ProjectName }}_
-      {{- .Version }}_azure_
-      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
-      {{- .Arch }}
-      {{- with .Arm }}v{{ . }}{{ end }}
-      {{- with .Mips }}_{{ . }}{{ end }}
-      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
-  - id: binarylane
-    ids:
-    - binarylane
-    format_overrides:
-      - goos: windows
-        formats: zip
-    wrap_in_directory: true
-    name_template: >-
-      {{ .ProjectName }}_
-      {{- .Version }}_binarylane_
-      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
-      {{- .Arch }}
-      {{- with .Arm }}v{{ . }}{{ end }}
-      {{- with .Mips }}_{{ . }}{{ end }}
-      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
-  - id: bluecat
-    ids:
-    - bluecat
-    format_overrides:
-      - goos: windows
-        formats: zip
-    wrap_in_directory: true
-    name_template: >-
-      {{ .ProjectName }}_
-      {{- .Version }}_bluecat_
-      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
-      {{- .Arch }}
-      {{- with .Arm }}v{{ . }}{{ end }}
-      {{- with .Mips }}_{{ . }}{{ end }}
-      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
   - id: bunny
     ids:
     - bunny
@@ -5421,6 +5026,21 @@ archives:
       {{- with .Arm }}v{{ . }}{{ end }}
       {{- with .Mips }}_{{ . }}{{ end }}
       {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
+  - id: muumuu
+    ids:
+    - muumuu
+    format_overrides:
+      - goos: windows
+        formats: zip
+    wrap_in_directory: true
+    name_template: >-
+      {{ .ProjectName }}_
+      {{- .Version }}_muumuu_
+      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
+      {{- .Arch }}
+      {{- with .Arm }}v{{ . }}{{ end }}
+      {{- with .Mips }}_{{ . }}{{ end }}
+      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
   - id: mythicbeasts
     ids:
     - mythicbeasts
@@ -5446,6 +5066,21 @@ archives:
     name_template: >-
       {{ .ProjectName }}_
       {{- .Version }}_namecheap_
+      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
+      {{- .Arch }}
+      {{- with .Arm }}v{{ . }}{{ end }}
+      {{- with .Mips }}_{{ . }}{{ end }}
+      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
+  - id: nameocean
+    ids:
+    - nameocean
+    format_overrides:
+      - goos: windows
+        formats: zip
+    wrap_in_directory: true
+    name_template: >-
+      {{ .ProjectName }}_
+      {{- .Version }}_nameocean_
       {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
       {{- .Arch }}
       {{- with .Arm }}v{{ . }}{{ end }}
@@ -5566,6 +5201,21 @@ archives:
     name_template: >-
       {{ .ProjectName }}_
       {{- .Version }}_njalla_
+      {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
+      {{- .Arch }}
+      {{- with .Arm }}v{{ . }}{{ end }}
+      {{- with .Mips }}_{{ . }}{{ end }}
+      {{- if not (eq .Amd64 "v1") }}{{ .Amd64 }}{{ end }}
+  - id: noderings
+    ids:
+    - noderings
+    format_overrides:
+      - goos: windows
+        formats: zip
+    wrap_in_directory: true
+    name_template: >-
+      {{ .ProjectName }}_
+      {{- .Version }}_noderings_
       {{- if eq .Os "darwin" }}mac{{ else }}{{ .Os }}{{ end }}_
       {{- .Arch }}
       {{- with .Arm }}v{{ . }}{{ end }}
@@ -5992,14 +5642,6 @@ release:
 
     | Name | Version | Source | Docs |
     | :--- | :------ | :----- | :--: |
-    | acmedns | `v0.7.0` | [`github.com/caddy-dns/acmedns`](https://github.com/caddy-dns/acmedns) | [📖](https://caddyserver.com/docs/modules/dns.providers.acmedns) |
-    | acmeproxy | `v1.1.1` | [`github.com/caddy-dns/acmeproxy`](https://github.com/caddy-dns/acmeproxy) | [📖](https://caddyserver.com/docs/modules/dns.providers.acmeproxy) |
-    | alidns | `v1.0.29` | [`github.com/caddy-dns/alidns`](https://github.com/caddy-dns/alidns) | [📖](https://caddyserver.com/docs/modules/dns.providers.alidns) |
-    | all-inkl | `v0.2.5` | [`github.com/caddy-dns/all-inkl`](https://github.com/caddy-dns/all-inkl) | [📖](https://caddyserver.com/docs/modules/dns.providers.all-inkl) |
-    | arvancloud | `v0.1.0` | [`github.com/caddy-dns/arvancloud`](https://github.com/caddy-dns/arvancloud) | [📖](https://caddyserver.com/docs/modules/dns.providers.arvancloud) |
-    | azure | `v0.6.0` | [`github.com/caddy-dns/azure`](https://github.com/caddy-dns/azure) | [📖](https://caddyserver.com/docs/modules/dns.providers.azure) |
-    | binarylane | `v0.1.0` | [`github.com/caddy-dns/binarylane`](https://github.com/caddy-dns/binarylane) | [📖](https://caddyserver.com/docs/modules/dns.providers.binarylane) |
-    | bluecat | `v0.1.7` | [`github.com/caddy-dns/bluecat`](https://github.com/caddy-dns/bluecat) | [📖](https://caddyserver.com/docs/modules/dns.providers.bluecat) |
     | bunny | `v1.2.0` | [`github.com/caddy-dns/bunny`](https://github.com/caddy-dns/bunny) | [📖](https://caddyserver.com/docs/modules/dns.providers.bunny) |
     | cloudflare | `v0.2.4` | [`github.com/caddy-dns/cloudflare`](https://github.com/caddy-dns/cloudflare) | [📖](https://caddyserver.com/docs/modules/dns.providers.cloudflare) |
     | cloudns | `v1.2.0` | [`github.com/caddy-dns/cloudns`](https://github.com/caddy-dns/cloudns) | [📖](https://caddyserver.com/docs/modules/dns.providers.cloudns) |
@@ -6041,16 +5683,19 @@ release:
     | metaname | `v0.3.1` | [`github.com/caddy-dns/metaname`](https://github.com/caddy-dns/metaname) | [📖](https://caddyserver.com/docs/modules/dns.providers.metaname) |
     | mijnhost | `v1.2.1` | [`github.com/caddy-dns/mijnhost`](https://github.com/caddy-dns/mijnhost) | [📖](https://caddyserver.com/docs/modules/dns.providers.mijnhost) |
     | mittwald | `v0.1.0` | [`github.com/caddy-dns/mittwald`](https://github.com/caddy-dns/mittwald) | [📖](https://caddyserver.com/docs/modules/dns.providers.mittwald) |
+    | muumuu | `v0.1.1` | [`github.com/caddy-dns/muumuu`](https://github.com/caddy-dns/muumuu) | [📖](https://caddyserver.com/docs/modules/dns.providers.muumuu) |
     | mythicbeasts | `v1.0.5` | [`github.com/caddy-dns/mythicbeasts`](https://github.com/caddy-dns/mythicbeasts) | [📖](https://caddyserver.com/docs/modules/dns.providers.mythicbeasts) |
     | namecheap | `v1.0.0` | [`github.com/caddy-dns/namecheap`](https://github.com/caddy-dns/namecheap) | [📖](https://caddyserver.com/docs/modules/dns.providers.namecheap) |
+    | nameocean | `v0.1.0` | [`github.com/caddy-dns/nameocean`](https://github.com/caddy-dns/nameocean) | [📖](https://caddyserver.com/docs/modules/dns.providers.nameocean) |
     | namesilo | `v0.0.0-20260219111433-e646346d8db8` | [`github.com/caddy-dns/namesilo`](https://github.com/caddy-dns/namesilo) | [📖](https://caddyserver.com/docs/modules/dns.providers.namesilo) |
     | nanelo | `v0.2.0` | [`github.com/caddy-dns/nanelo`](https://github.com/caddy-dns/nanelo) | [📖](https://caddyserver.com/docs/modules/dns.providers.nanelo) |
-    | neoserv | `v0.2.0` | [`github.com/caddy-dns/neoserv`](https://github.com/caddy-dns/neoserv) | [📖](https://caddyserver.com/docs/modules/dns.providers.neoserv) |
+    | neoserv | `v0.3.0` | [`github.com/caddy-dns/neoserv`](https://github.com/caddy-dns/neoserv) | [📖](https://caddyserver.com/docs/modules/dns.providers.neoserv) |
     | netcup | `v1.0.0` | [`github.com/caddy-dns/netcup`](https://github.com/caddy-dns/netcup) | [📖](https://caddyserver.com/docs/modules/dns.providers.netcup) |
     | netlify | `v1.2.0` | [`github.com/caddy-dns/netlify`](https://github.com/caddy-dns/netlify) | [📖](https://caddyserver.com/docs/modules/dns.providers.netlify) |
     | netnod | `v1.0.0` | [`github.com/caddy-dns/netnod`](https://github.com/caddy-dns/netnod) | [📖](https://caddyserver.com/docs/modules/dns.providers.netnod) |
     | nfsn | `v1.0.0` | [`github.com/caddy-dns/nfsn`](https://github.com/caddy-dns/nfsn) | [📖](https://caddyserver.com/docs/modules/dns.providers.nfsn) |
     | njalla | `v1.0.0` | [`github.com/caddy-dns/njalla`](https://github.com/caddy-dns/njalla) | [📖](https://caddyserver.com/docs/modules/dns.providers.njalla) |
+    | noderings | `v0.1.0` | [`github.com/caddy-dns/noderings`](https://github.com/caddy-dns/noderings) | [📖](https://caddyserver.com/docs/modules/dns.providers.noderings) |
     | oraclecloud | `v1.0.1` | [`github.com/caddy-dns/oraclecloud`](https://github.com/caddy-dns/oraclecloud) | [📖](https://caddyserver.com/docs/modules/dns.providers.oraclecloud) |
     | ovh | `v1.1.0` | [`github.com/caddy-dns/ovh`](https://github.com/caddy-dns/ovh) | [📖](https://caddyserver.com/docs/modules/dns.providers.ovh) |
     | parspack | `v0.1.0` | [`github.com/caddy-dns/parspack`](https://github.com/caddy-dns/parspack) | [📖](https://caddyserver.com/docs/modules/dns.providers.parspack) |
@@ -6058,7 +5703,7 @@ release:
     | powerdns | `v1.0.2` | [`github.com/caddy-dns/powerdns`](https://github.com/caddy-dns/powerdns) | [📖](https://caddyserver.com/docs/modules/dns.providers.powerdns) |
     | pph | `v0.0.3` | [`github.com/caddy-dns/pph`](https://github.com/caddy-dns/pph) | [📖](https://caddyserver.com/docs/modules/dns.providers.pph) |
     | regery | `v1.1.0` | [`github.com/caddy-dns/regery`](https://github.com/caddy-dns/regery) | [📖](https://caddyserver.com/docs/modules/dns.providers.regery) |
-    | regfish | `v0.0.0-20260304102646-e8c40e7e99ad` | [`github.com/caddy-dns/regfish`](https://github.com/caddy-dns/regfish) | [📖](https://caddyserver.com/docs/modules/dns.providers.regfish) |
+    | regfish | `v0.0.0-20261130081909-d13374e643f2` | [`github.com/caddy-dns/regfish`](https://github.com/caddy-dns/regfish) | [📖](https://caddyserver.com/docs/modules/dns.providers.regfish) |
     | rfc2136 | `v1.0.0` | [`github.com/caddy-dns/rfc2136`](https://github.com/caddy-dns/rfc2136) | [📖](https://caddyserver.com/docs/modules/dns.providers.rfc2136) |
     | route53 | `v1.6.3` | [`github.com/caddy-dns/route53`](https://github.com/caddy-dns/route53) | [📖](https://caddyserver.com/docs/modules/dns.providers.route53) |
     | scaleway | `v0.2.2` | [`github.com/caddy-dns/scaleway`](https://github.com/caddy-dns/scaleway) | [📖](https://caddyserver.com/docs/modules/dns.providers.scaleway) |

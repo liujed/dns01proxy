@@ -4,7 +4,7 @@ package main
 import (
 	"strings"
 
-	_ "github.com/caddy-dns/arvancloud"
+	_ "github.com/caddy-dns/noderings"
 	"github.com/liujed/dns01proxy"
 	"github.com/liujed/dns01proxy/cmd"
 )

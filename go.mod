@@ -3,14 +3,6 @@ module github.com/liujed/dns01proxy
 go 1.26.8
 
 require (
-	github.com/caddy-dns/acmedns v0.7.0
-	github.com/caddy-dns/acmeproxy v1.1.1
-	github.com/caddy-dns/alidns v1.0.29
-	github.com/caddy-dns/all-inkl v0.2.5
-	github.com/caddy-dns/arvancloud v0.1.0
-	github.com/caddy-dns/azure v0.6.0
-	github.com/caddy-dns/binarylane v0.1.0
-	github.com/caddy-dns/bluecat v0.1.7
 	github.com/caddy-dns/bunny v1.2.0
 	github.com/caddy-dns/cloudflare v0.2.4
 	github.com/caddy-dns/cloudns v1.2.0
@@ -52,16 +44,19 @@ require (
 	github.com/caddy-dns/metaname v0.3.1
 	github.com/caddy-dns/mijnhost v1.2.1
 	github.com/caddy-dns/mittwald v0.1.0
+	github.com/caddy-dns/muumuu v0.1.1
 	github.com/caddy-dns/mythicbeasts v1.0.5
 	github.com/caddy-dns/namecheap v1.0.0
+	github.com/caddy-dns/nameocean v0.1.0
 	github.com/caddy-dns/namesilo v0.0.0-20260219111433-e646346d8db8
 	github.com/caddy-dns/nanelo v0.2.0
-	github.com/caddy-dns/neoserv v0.2.0
+	github.com/caddy-dns/neoserv v0.3.0
 	github.com/caddy-dns/netcup v1.0.0
 	github.com/caddy-dns/netlify v1.2.0
 	github.com/caddy-dns/netnod v1.0.0
 	github.com/caddy-dns/nfsn v1.0.0
 	github.com/caddy-dns/njalla v1.0.0
+	github.com/caddy-dns/noderings v0.1.0
 	github.com/caddy-dns/oraclecloud v1.0.1
 	github.com/caddy-dns/ovh v1.1.0
 	github.com/caddy-dns/parspack v0.1.0
@@ -69,7 +64,7 @@ require (
 	github.com/caddy-dns/powerdns v1.0.2
 	github.com/caddy-dns/pph v0.0.3
 	github.com/caddy-dns/regery v1.1.0
-	github.com/caddy-dns/regfish v0.0.0-20260304102646-e8c40e7e99ad
+	github.com/caddy-dns/regfish v0.0.0-20261130081909-d13374e643f2
 	github.com/caddy-dns/rfc2136 v1.0.0
 	github.com/caddy-dns/route53 v1.6.3
 	github.com/caddy-dns/scaleway v0.2.2
@@ -105,19 +100,14 @@ require (
 	filippo.io/bigmod v0.1.0 // indirect
 	filippo.io/edwards25519 v1.2.0 // indirect
 	github.com/AndreasBriese/bbloom v0.0.0-20190825152654-46b345b51c96 // indirect
-	github.com/Azure/azure-sdk-for-go/sdk/azcore v1.23.1 // indirect
-	github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.14.1 // indirect
-	github.com/Azure/azure-sdk-for-go/sdk/internal v1.12.0 // indirect
-	github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/dns/armdns v1.2.0 // indirect
-	github.com/AzureAD/microsoft-authentication-library-for-go v1.8.0 // indirect
 	github.com/BurntSushi/toml v1.6.0 // indirect
 	github.com/G-Core/gcore-dns-sdk-go v0.3.0 // indirect
 	github.com/KimMachineGun/automemlimit v1.0.0 // indirect
 	github.com/Masterminds/goutils v1.1.1 // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
 	github.com/Masterminds/sprig/v3 v3.3.0 // indirect
-	github.com/PuerkitoBio/goquery v1.12.0 // indirect
-	github.com/andybalholm/cascadia v1.3.4 // indirect
+	github.com/PuerkitoBio/goquery v1.14.0 // indirect
+	github.com/andybalholm/cascadia v1.3.5 // indirect
 	github.com/antlr4-go/antlr/v4 v4.13.1 // indirect
 	github.com/aryann/difflib v0.0.0-20210328193216-ff5ff6dc229b // indirect
 	github.com/aws/aws-sdk-go-v2 v1.48.0 // indirect
@@ -147,7 +137,6 @@ require (
 	github.com/cespare/xxhash v1.1.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/chzyer/readline v1.5.1 // indirect
-	github.com/clbanning/mxj v1.8.4 // indirect
 	github.com/cloudflare/circl v1.6.5 // indirect
 	github.com/coreos/go-oidc/v3 v3.21.0 // indirect
 	github.com/cpuguy83/go-md2man/v2 v2.0.7 // indirect
@@ -189,7 +178,6 @@ require (
 	github.com/go-sql-driver/mysql v1.10.1 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/gofrs/flock v0.13.0 // indirect
-	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/golang/snappy v1.0.0 // indirect
 	github.com/google/go-querystring v1.2.0 // indirect
@@ -208,17 +196,8 @@ require (
 	github.com/jackc/puddle/v2 v2.2.2 // indirect
 	github.com/john-k/dnsmadeeasy v1.1.0 // indirect
 	github.com/klauspost/compress v1.20.1 // indirect
-	github.com/klauspost/cpuid/v2 v2.4.0 // indirect
+	github.com/klauspost/cpuid/v2 v2.4.2 // indirect
 	github.com/kolo/xmlrpc v0.0.0-20220921171641-a4b6fa1dd06b // indirect
-	github.com/kylelemons/godebug v1.1.0 // indirect
-	github.com/libdns/acmedns v0.5.0 // indirect
-	github.com/libdns/acmeproxy v0.0.0-20250423082816-f8e0a6620ddd // indirect
-	github.com/libdns/alidns v1.0.7 // indirect
-	github.com/libdns/all-inkl v0.2.5 // indirect
-	github.com/libdns/arvancloud v0.1.0 // indirect
-	github.com/libdns/azure v0.5.0 // indirect
-	github.com/libdns/binarylane v0.1.0 // indirect
-	github.com/libdns/bluecat v0.1.8 // indirect
 	github.com/libdns/bunny v1.4.0 // indirect
 	github.com/libdns/cloudflare v0.2.2 // indirect
 	github.com/libdns/cloudns v1.2.0 // indirect
@@ -261,16 +240,19 @@ require (
 	github.com/libdns/metaname v0.4.1 // indirect
 	github.com/libdns/mijnhost v1.2.1 // indirect
 	github.com/libdns/mittwald v1.0.1 // indirect
+	github.com/libdns/muumuu v0.1.1 // indirect
 	github.com/libdns/mythicbeasts v1.0.6 // indirect
 	github.com/libdns/namecheap v1.0.0 // indirect
+	github.com/libdns/nameocean v0.1.0 // indirect
 	github.com/libdns/namesilo v1.0.0 // indirect
 	github.com/libdns/nanelo v1.1.0 // indirect
-	github.com/libdns/neoserv v0.2.0 // indirect
+	github.com/libdns/neoserv v0.3.0 // indirect
 	github.com/libdns/netcup v1.0.0 // indirect
 	github.com/libdns/netlify v1.2.0 // indirect
 	github.com/libdns/netnod v1.0.0 // indirect
 	github.com/libdns/nfsn v1.0.0 // indirect
 	github.com/libdns/njalla v1.0.0 // indirect
+	github.com/libdns/noderings v0.1.0 // indirect
 	github.com/libdns/oraclecloud v1.1.2 // indirect
 	github.com/libdns/ovh v1.1.0 // indirect
 	github.com/libdns/parspack v0.1.0 // indirect
@@ -278,7 +260,7 @@ require (
 	github.com/libdns/powerdns v0.1.4 // indirect
 	github.com/libdns/pph v0.0.3 // indirect
 	github.com/libdns/regery v1.1.0 // indirect
-	github.com/libdns/regfish v0.0.0-20250710113612-8b64bd89b1ca // indirect
+	github.com/libdns/regfish v0.1.0 // indirect
 	github.com/libdns/rfc2136 v1.0.0 // indirect
 	github.com/libdns/route53 v1.6.3 // indirect
 	github.com/libdns/scaleway v0.3.1 // indirect
@@ -317,19 +299,19 @@ require (
 	github.com/oklog/ulid/v2 v2.1.1 // indirect
 	github.com/oracle/oci-go-sdk/v65 v65.109.2 // indirect
 	github.com/ovh/go-ovh v1.7.0 // indirect
+	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/pbergman/provider v1.1.1 // indirect
 	github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58 // indirect
-	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/pquerna/otp v1.5.0 // indirect
-	github.com/prometheus/client_golang v1.24.1 // indirect
+	github.com/prometheus/client_golang v1.25.0 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
-	github.com/prometheus/common v0.71.0 // indirect
+	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/otlptranslator v1.0.0 // indirect
-	github.com/prometheus/procfs v0.22.0 // indirect
+	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/quic-go/qpack v0.6.0 // indirect
 	github.com/quic-go/quic-go v0.63.0 // indirect
-	github.com/regfish/regfish-dnsapi-go v0.1.1 // indirect
+	github.com/regfish/regfish-dnsapi-go v0.3.0 // indirect
 	github.com/rs/xid v1.6.0 // indirect
 	github.com/russross/blackfriday/v2 v2.1.0 // indirect
 	github.com/scaleway/scaleway-sdk-go v1.0.0-beta.36 // indirect
@@ -348,7 +330,6 @@ require (
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/tailscale/go-winio v0.0.0-20231025203758-c4f33415bf55 // indirect
 	github.com/tailscale/tscert v0.0.0-20251216020129-aea342f6d747 // indirect
-	github.com/tiaguinho/gosoap v1.4.4 // indirect
 	github.com/tidwall/gjson v1.18.0 // indirect
 	github.com/tidwall/match v1.1.1 // indirect
 	github.com/tidwall/pretty v1.2.0 // indirect
@@ -385,16 +366,16 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	go.uber.org/zap v1.28.0 // indirect
 	go.uber.org/zap/exp v0.3.0 // indirect
-	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/crypto v0.57.0 // indirect
+	go.yaml.in/yaml/v3 v3.0.6 // indirect
+	golang.org/x/crypto v0.59.0 // indirect
 	golang.org/x/crypto/x509roots/fallback v0.0.0-20261030153154-30a33513ff6d // indirect
 	golang.org/x/exp v0.0.0-20260908205506-85c1c2202aba // indirect
-	golang.org/x/net v0.60.0 // indirect
-	golang.org/x/oauth2 v0.37.0 // indirect
-	golang.org/x/sync v0.23.0 // indirect
-	golang.org/x/sys v0.48.0 // indirect
-	golang.org/x/term v0.46.0 // indirect
-	golang.org/x/text v0.42.0 // indirect
+	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/oauth2 v0.38.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/term v0.48.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
 	golang.org/x/time v0.16.0 // indirect
 	google.golang.org/api v0.298.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20260921155816-b14227669459 // indirect
