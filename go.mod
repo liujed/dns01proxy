@@ -50,7 +50,7 @@ require (
 	github.com/caddy-dns/luadns v0.1.0
 	github.com/caddy-dns/mailinabox v1.0.0
 	github.com/caddy-dns/metaname v0.3.1
-	github.com/caddy-dns/mijnhost v1.2.1
+	github.com/caddy-dns/mijnhost v1.3.0
 	github.com/caddy-dns/mittwald v0.1.0
 	github.com/caddy-dns/muumuu v0.1.1
 	github.com/caddy-dns/mythicbeasts v1.0.5
@@ -262,7 +262,7 @@ require (
 	github.com/libdns/luadns v0.2.0 // indirect
 	github.com/libdns/mailinabox v1.0.0 // indirect
 	github.com/libdns/metaname v0.4.1 // indirect
-	github.com/libdns/mijnhost v1.2.1 // indirect
+	github.com/libdns/mijnhost v1.3.1 // indirect
 	github.com/libdns/mittwald v1.0.1 // indirect
 	github.com/libdns/muumuu v0.1.1 // indirect
 	github.com/libdns/mythicbeasts v1.0.6 // indirect
@@ -324,6 +324,8 @@ require (
 	github.com/oracle/oci-go-sdk/v65 v65.109.2 // indirect
 	github.com/ovh/go-ovh v1.7.0 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
+	github.com/pbergman/http-client-utils v0.2.0 // indirect
+	github.com/pbergman/libdns-provider v0.1.1 // indirect
 	github.com/pbergman/provider v1.1.1 // indirect
 	github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58 // indirect
 	github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c // indirect
