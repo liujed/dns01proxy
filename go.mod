@@ -66,7 +66,7 @@ require (
 	github.com/caddy-dns/njalla v1.0.0
 	github.com/caddy-dns/noderings v0.1.0
 	github.com/caddy-dns/oraclecloud v1.0.1
-	github.com/caddy-dns/ovh v1.1.0
+	github.com/caddy-dns/ovh v1.1.1
 	github.com/caddy-dns/parspack v0.1.0
 	github.com/caddy-dns/porkbun v0.3.1
 	github.com/caddy-dns/powerdns v1.0.2
@@ -278,7 +278,7 @@ require (
 	github.com/libdns/njalla v1.0.0 // indirect
 	github.com/libdns/noderings v0.1.0 // indirect
 	github.com/libdns/oraclecloud v1.1.2 // indirect
-	github.com/libdns/ovh v1.1.0 // indirect
+	github.com/libdns/ovh v1.1.1 // indirect
 	github.com/libdns/parspack v0.1.0 // indirect
 	github.com/libdns/porkbun v1.0.1 // indirect
 	github.com/libdns/powerdns v0.1.4 // indirect
@@ -322,7 +322,7 @@ require (
 	github.com/nlnwa/whatwg-url v0.6.2 // indirect
 	github.com/oklog/ulid/v2 v2.1.1 // indirect
 	github.com/oracle/oci-go-sdk/v65 v65.109.2 // indirect
-	github.com/ovh/go-ovh v1.7.0 // indirect
+	github.com/ovh/go-ovh v1.10.0 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/pbergman/provider v1.1.1 // indirect
 	github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58 // indirect

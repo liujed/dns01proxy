@@ -340,8 +340,8 @@ github.com/caddy-dns/noderings v0.1.0 h1:i+IdGx1ernmj5WXh6ChKKMFofjGue4hEKRd3Wbm
 github.com/caddy-dns/noderings v0.1.0/go.mod h1:JuIfGT8qR+epScMHRBSQEaN0b/wQoE/dFkQGUVZrE6o=
 github.com/caddy-dns/oraclecloud v1.0.1 h1:EM7NgMKFzRKTPgfW+aiyW8z1mJuxdqHYZ0j4XqI0Ge4=
 github.com/caddy-dns/oraclecloud v1.0.1/go.mod h1:6cH2m04VqfRlLDA1Pv+ioqB+yLywiWCkL+xabuhwF3g=
-github.com/caddy-dns/ovh v1.1.0 h1:CiqT4b3y/lK4j7FQTsUggdru4GqsY6yU8W0zStS54MI=
-github.com/caddy-dns/ovh v1.1.0/go.mod h1:bE549CJV/E/WhnKMAcQOtnjdU+kE6Cn7pRPy0cbcybk=
+github.com/caddy-dns/ovh v1.1.1 h1:TbGRL45ESkBjqDqagwAoXqtc+JiJA3Qm5oikVVnmZ9s=
+github.com/caddy-dns/ovh v1.1.1/go.mod h1:3ZsS/Wb6KpyU+jcp6gytOSughBjpIdz3vTz5gACYDTo=
 github.com/caddy-dns/parspack v0.1.0 h1:PTbF6+5cjdcuvPCapAp2YJcn//G/H6BlugsvlpfhES4=
 github.com/caddy-dns/parspack v0.1.0/go.mod h1:KNFZnBCC7/jyK9RPUAhWZ3k36oYH4ZLF5H/wHzUQcGI=
 github.com/caddy-dns/porkbun v0.3.1 h1:+W9ijfpYwWDr8tYEfMMKTxpaG11RvvpZyQ3fCD8XmlA=
@@ -1131,8 +1131,8 @@ github.com/libdns/noderings v0.1.0 h1:E9zdTUfMA2EU6uHlnw2luxmHa0TnOXi1oGyGK/eSgX
 github.com/libdns/noderings v0.1.0/go.mod h1:A4xueL+H7QSINKQdoKJnZ6WCnpoeL+kWDzTBG6TFDd4=
 github.com/libdns/oraclecloud v1.1.2 h1:9q3cGBXfvLjAHxzsky8StzIt6D2diogy8q/96mrccko=
 github.com/libdns/oraclecloud v1.1.2/go.mod h1:yZnVP1HwcCsQT6C/ZFmfTGda5Xa6/7TavfnYT/LU4mA=
-github.com/libdns/ovh v1.1.0 h1:J909NRjU2IwRxvwwuvrHRomQ7lyetZdUISkqEhgmNYA=
-github.com/libdns/ovh v1.1.0/go.mod h1:NspcMQgmvCyHr4jhu+Zli/RQ86Vvt+jNtLzMMeOP8ag=
+github.com/libdns/ovh v1.1.1 h1:flE7/z+QT3Hxx1vSGA4ITsdxXQH0WYilnreXEUaQCuU=
+github.com/libdns/ovh v1.1.1/go.mod h1:u89ujyYulTxnXsQbzrwAqq1CPxjo00vy6TFC7M7uXRU=
 github.com/libdns/parspack v0.1.0 h1:z9ZaiyV9HwoHU+Ricnq90QrAdS59U90nHZ+6nO6OJvU=
 github.com/libdns/parspack v0.1.0/go.mod h1:lp3M7vdOCH9wMVTgxAufr/T6+4UhNY9nHFsLBzjfVko=
 github.com/libdns/porkbun v1.0.1 h1:jNf1oSLZ313G7AnF1FfPXGtcrwOC4ZmEHO1l533pMJY=
@@ -1349,8 +1349,8 @@ github.com/openzipkin/zipkin-go v0.2.1/go.mod h1:NaW6tEwdmWMaCDZzg8sh+IBNOxHMPnh
 github.com/openzipkin/zipkin-go v0.2.2/go.mod h1:NaW6tEwdmWMaCDZzg8sh+IBNOxHMPnhQw8ySjnjRyN4=
 github.com/oracle/oci-go-sdk/v65 v65.109.2 h1:epzga51qucVjF+8ci2oYYq+mi3cE0DACGmC139WecMM=
 github.com/oracle/oci-go-sdk/v65 v65.109.2/go.mod h1:8ZzvzuEG/cFLFZhxg/Mg1w19KqyXBKO3c17QIc5PkGs=
-github.com/ovh/go-ovh v1.7.0 h1:V14nF7FwDjQrZt9g7jzcvAAQ3HN6DNShRFRMC3jLoPw=
-github.com/ovh/go-ovh v1.7.0/go.mod h1:cTVDnl94z4tl8pP1uZ/8jlVxntjSIf09bNcQ5TJSC7c=
+github.com/ovh/go-ovh v1.10.0 h1:TlH3Y7FRxgnPeYJHPbNSCESU8GkX2Sxo2ifaiS+IwH8=
+github.com/ovh/go-ovh v1.10.0/go.mod h1:cTVDnl94z4tl8pP1uZ/8jlVxntjSIf09bNcQ5TJSC7c=
 github.com/pact-foundation/pact-go v1.0.4/go.mod h1:uExwJY4kCzNPcHRj+hCR/HBbOOIwwtUjcrb0b5/5kLM=
 github.com/pandatix/go-abnf v0.5.5 h1:EXex5KkRQx4Dm6GnpAcQnIMBs9KiK0uf8p/wq+4t9PM=
 github.com/pandatix/go-abnf v0.5.5/go.mod h1:AE0KD3/VNoCjGzc1gqetRKshbI4SYErXQ/8kPenR5mc=
