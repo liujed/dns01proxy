@@ -362,8 +362,8 @@ github.com/caddy-dns/scaleway v0.2.2 h1:xrUkrOMQZPB9BVVB/YuR96HTcKFp1Egl1DfFeOrv
 github.com/caddy-dns/scaleway v0.2.2/go.mod h1:PsMv0l+Sgb8OFntM0P9XiBrinnD8D3S7HjMM2l+XB3o=
 github.com/caddy-dns/selectel v1.2.0 h1:7xBaJNlE0fEjsD8jmd9dswwr5M37TbGqNZHV6UKwFQA=
 github.com/caddy-dns/selectel v1.2.0/go.mod h1:XFahQevSeM0XRWOyyTezvGgNpgO5nDQ4HXQtd5com7U=
-github.com/caddy-dns/servercow v0.3.0 h1:ajl9ERVO2hFHzRRqP2eoHnM9u9xP7OzYMpZg54jCM6w=
-github.com/caddy-dns/servercow v0.3.0/go.mod h1:1WFykdhf0BdzUcMZCiUlKm0IVZycri8kaI3lme2EkhQ=
+github.com/caddy-dns/servercow v0.4.0 h1:pmVdfZwGLaL+u3cjWzCkoEMcLnHcw1ceLWGpomO08dg=
+github.com/caddy-dns/servercow v0.4.0/go.mod h1:BlAIi3rLNdfHzePPCAOnTXuklWLCOJ3fqMTYwkvIo6E=
 github.com/caddy-dns/simplydotcom v1.1.0 h1:AdJpSz886HanevIEQjcqoCfLe8zeng3wEJ9tH8Wzwk8=
 github.com/caddy-dns/simplydotcom v1.1.0/go.mod h1:c5uUzRP4s6bnlGVi4OeLZeCvn9IKsTMUg4RANSWZ7Yk=
 github.com/caddy-dns/spaceship v1.0.0 h1:tgH5V9Z7yFO1da6Kb8f21hTfQ0JxS3WiCgBHqBykr6w=
@@ -1153,8 +1153,8 @@ github.com/libdns/scaleway v0.3.1 h1:PngueHmCpZi/dBcm6aZDr6aIkCDecW0ZFAHvL295XqM
 github.com/libdns/scaleway v0.3.1/go.mod h1:5Qvycz5Y3ROh5HPhcP452yW10wuFFViymcr3nR3mLKM=
 github.com/libdns/selectel v1.2.0 h1:119E2np4fK73JiX59K0VnV8ve9cTTr4RKnW5Z5QpCvM=
 github.com/libdns/selectel v1.2.0/go.mod h1:22PesbynLuhfbA6fbUCEx34CCXwlA67hklq/4nh4iLg=
-github.com/libdns/servercow v0.3.0 h1:45TyZc7IqlBuxhI16ImPVheYksGXAdbQBz3PzDvzCZc=
-github.com/libdns/servercow v0.3.0/go.mod h1:1eoxg6BvYzER/YchhOKHG3GPeFOhP6AQpmWREJxfUqY=
+github.com/libdns/servercow v0.4.0 h1:xt8Lv+z/UaPcXdIjEwYG4kvxn6+luRLbkXIeYSypIhI=
+github.com/libdns/servercow v0.4.0/go.mod h1:1eoxg6BvYzER/YchhOKHG3GPeFOhP6AQpmWREJxfUqY=
 github.com/libdns/simplydotcom v1.1.0 h1:Bzf2toEN+SkDOmhEl3TLKHTqFAUepPwJlxjs9Gob4KY=
 github.com/libdns/simplydotcom v1.1.0/go.mod h1:/Kmymu7kjcPe6mKVAzEIlzpsS4BePl0/s0AKCzPz/GM=
 github.com/libdns/spaceship v1.0.0 h1:v+O5e4mNyfns/H73nrM3+bYpIc4y1nuxv3dgBcCtJII=
