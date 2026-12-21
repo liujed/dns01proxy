@@ -308,8 +308,8 @@ github.com/caddy-dns/mailinabox v1.0.0 h1:hzAzB0xRQUTv/cqChvjdUJc/E8dkFyjapbhhY0
 github.com/caddy-dns/mailinabox v1.0.0/go.mod h1:tAm8AjOFpW4meIjJETrXqi9RtCPkBUXitPDcBaquT/8=
 github.com/caddy-dns/metaname v0.3.1 h1:b0a/1PLz3C9Kjv0IJfKkm8n1QiuWJlWi7XjeTIE59Do=
 github.com/caddy-dns/metaname v0.3.1/go.mod h1:9UniXAdrIPzs7N+ccMhgX3/JZo+Q3NIzWe6yx/fb9IU=
-github.com/caddy-dns/mijnhost v1.2.1 h1:wJG7/q+h+KNaC/4H6FHQtsud4aq2MCR/x58jddn/n+c=
-github.com/caddy-dns/mijnhost v1.2.1/go.mod h1:/EXNbFIU1apbKUCAwdzwGhwmjaCPfTMMEvK68WZeQaQ=
+github.com/caddy-dns/mijnhost v1.3.0 h1:4fkWXixUSPw2ch/vS17kB6JEAJMd3EYnFirHIzRmCxY=
+github.com/caddy-dns/mijnhost v1.3.0/go.mod h1:OJ8JY7qOJjsD8RyuM5rrTXrLdlJZtlO2rBU19mW6mwI=
 github.com/caddy-dns/mittwald v0.1.0 h1:HcDP3eS1h3PArkhYnROQm5dO/Sj7qw125wRdMzdpFLE=
 github.com/caddy-dns/mittwald v0.1.0/go.mod h1:/plyF8c5X3do2DKYT4lx8uY7tQ9+Nqq9Yi+L6qZnB1g=
 github.com/caddy-dns/muumuu v0.1.1 h1:aQoY34k9+FkTJSjO1Guma3Crg8NWTM1XHoWBkF30a0g=
@@ -1099,8 +1099,8 @@ github.com/libdns/mailinabox v1.0.0 h1:e5CY7TPAIzxYPSq/LyuLZ8HQe+N4xwj75AMoNVJCQ
 github.com/libdns/mailinabox v1.0.0/go.mod h1:6MRAO/RlJyh7NajEaGjN/J1Ue6bJ0hM72ajU1h9CD2I=
 github.com/libdns/metaname v0.4.1 h1:uTMnGnFnLGaSobuP1rnLVlDshc7BD6ImKeg/4agd5Tg=
 github.com/libdns/metaname v0.4.1/go.mod h1:8ScdpqoOsG7n+nc2Y7hnEyttiTqspq/VxRg9mjSviHY=
-github.com/libdns/mijnhost v1.2.1 h1:wdyx+6LOKwRXdvsE9QooheCth1DSKGBjXTzlvbPokZ8=
-github.com/libdns/mijnhost v1.2.1/go.mod h1:h39C52Q1Lcj+uIwdoEkBl+csYSYsjilHMMYXsN8u3vg=
+github.com/libdns/mijnhost v1.3.1 h1:OL3u77sPxdR8YRTBDCdfxwi9gzSTBBrh+bQuw/KMdk0=
+github.com/libdns/mijnhost v1.3.1/go.mod h1:HIyePW6rfiFtzIyZJ3dnfy3JC7j8u2qTpvpI10iezHY=
 github.com/libdns/mittwald v1.0.1 h1:ZOthTHIX0+U8auvHy9CS1OsPsI08sAjmwkiRQhKWHtI=
 github.com/libdns/mittwald v1.0.1/go.mod h1:J7/Xsdl6NRLozsnUiw7KuQSvfNpPP4jJ1kZUM3+Y6es=
 github.com/libdns/muumuu v0.1.1 h1:Z1Jnll6VsM8OeTkWBqiy9Q2L+BG11IcyxAHwQBRtj2Q=
@@ -1355,6 +1355,10 @@ github.com/pact-foundation/pact-go v1.0.4/go.mod h1:uExwJY4kCzNPcHRj+hCR/HBbOOIw
 github.com/pandatix/go-abnf v0.5.5 h1:EXex5KkRQx4Dm6GnpAcQnIMBs9KiK0uf8p/wq+4t9PM=
 github.com/pandatix/go-abnf v0.5.5/go.mod h1:AE0KD3/VNoCjGzc1gqetRKshbI4SYErXQ/8kPenR5mc=
 github.com/pascaldekloe/goe v0.0.0-20180627143212-57f6aae5913c/go.mod h1:lzWF7FIEvWOWxwDKqyGYQf6ZUaNfKdP144TG7ZOy1lc=
+github.com/pbergman/http-client-utils v0.2.0 h1:XyKZa/OGuNs5nkQbzTNTYgXpZBxysfsyukc0ViGjZ6M=
+github.com/pbergman/http-client-utils v0.2.0/go.mod h1:AoD1P5jartI+iMOT7FBUs1/T2f4Kie4UZ8No1ZOkaMM=
+github.com/pbergman/libdns-provider v0.1.1 h1:3IbFW6bAtsuYhr6oh4z/L+R9gQJaUGu9Iu9Z9/W71Gk=
+github.com/pbergman/libdns-provider v0.1.1/go.mod h1:F9ZAcAEkPePRR9YD6ijCqgpC8W7XNKRD8TDSm8yFnsE=
 github.com/pbergman/provider v1.1.1 h1:6M/Dw+lcUvIpszGK2VKOcpKD08D7ptb1iDCLrNo1QY0=
 github.com/pbergman/provider v1.1.1/go.mod h1:g1TbkwPsOBLcdsVRBNrm+nUq5LsA9rn77rjUAVEMXw0=
 github.com/pbnjay/memory v0.0.0-20210728143218-7b4eea64cf58 h1:onHthvaw9LFnH4t2DcNVpwGmV9E1BkGknEliJkfwQj0=
